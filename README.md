@@ -65,18 +65,6 @@ Example
 Input : 1000 - 2000
 Output: -1000
 
-🗂️ Project Structure
-Arbitrary-Precision-Calculator/
-├── main.c
-├── add.c
-├── sub.c
-├── mul.c
-├── div.c
-├── list.c
-├── list.h
-├── calculator.h
-└── README.md
-
 ⚙️ How It Works
 
 Each digit of a number is stored in a node of a doubly linked list
